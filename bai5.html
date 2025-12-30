@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form acction="">
+        <label>Họ và tên</label>
+        <input type="name" id="name" name="name" />
+        <br />
+        <label>Ngày sinh</label>
+        <input type="date" id="date" name="date" />
+        <br />
+        <label>Giới tính</label>
+        <input type="radio"  name="gender">Nam
+        <input type="radio"  name="gender">Nữ
+        <br />
+        <label>Số điện thoại: </label>
+        <input type="tel" id="phone" name="phone" pattenr="[0-9]{3}-[0-9]{2}-[0-9]{3}" />
+        <br />
+        <label>Email: </label>
+        <input type="email" id="email" name="email" />
+        <br />
+        <label>Địa cchỉ: </label>
+        <textarea id="address" name="address" rows="4" cols="50"></textarea>
+        <br />
+        <label>Vai trò trong nhóm: </label>
+        <select name="role" >
+            <option >Trưởng nhóm</option>
+            <option>Phó nhóm</option>
+            <option>Thành viên</option>
+        </select>
+        <br />
+        <label>Sở thích: </label>
+        <input type="text" id="hobby" name="hobby" />
+        <br />
+        <label>Kĩ năng</label>
+        <textarea id="kĩ năng" name="kĩ năng" rows="2" cols="25"></textarea>
+        <br />
+        <label>Thời gian rảnh: </label>
+        <input type="checkbox" name="time">Sáng
+        <input type="checkbox" name="time">Chiều
+        <input type="checkbox" name="time">Tối 
+        <br />
+        <label>Lý do tham gia nhóm: </label>
+        <textarea id="reason" name="reason" rows="4" cols="50"></textarea>
+        <br />
+        <label>Màu yêu thích: </label>
+        <input type="color" id="color" name="color" />
+        <br />
+        <label>Đăng kí bản tin: </label>
+        <input type="checkbox" name="newsletter" />Có
+        <br />
+        <label>Nhận thông báo email: </label>
+        <input type="radio" name="garden" />mail
+        <input type="radio" name="garden" />SMS
+        <br />
+        <button>Đăng kí thành viên</button>
+    </form>
+</body>
+</html>
